@@ -1,0 +1,2 @@
+lua Uno.lua
+pause
